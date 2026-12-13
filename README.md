@@ -20,7 +20,6 @@ npm start
 
 ## Project structure
 
-```
 app/                 Next.js App Router pages, layout, global styles, SEO metadata
 components/sections/ Page sections (Hero, Treatments, FAQ, Appointment, etc.)
 components/ui/       Reusable primitives (Button, SectionTitle, PlaceholderImage, slider)
